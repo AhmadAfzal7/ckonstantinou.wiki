@@ -9,5 +9,14 @@
 ## Day-3
 * Opened the toy example website and tried to understood it.
 * starting implementing toy example on my laptop using both docker and ubuntu.
-* 
-![Screenshot (46)](https://user-images.githubusercontent.com/73241051/232210152-1982c701-a6cc-460a-999e-526b569fbe6c.png)
+* As I do not have a Linux operating system, I installed Windows Subsystem for Linux and then installed Ubuntu. I Installed PostgreSQL and FlexMeasures 
+  using Ubuntu and created a database as mentioned on the toy-example website. The code was working properly until the FlexMeasures UI part. Every time I 
+  code in Ubuntu, the site http://localhost:5000/assets/ was not opening. I don't know what the issue was, but I tried again and again. It would always 
+  stop at that point. So, I reverted towards docker as there was mentioned on site that docker was the better choice as FlexMeasures required some 
+  libraries with lots of C code support (e.g., NumPy) and docker uses a prepared Linux image, so it’ll work there.
+* Started the toy example on docker and reproduced the results by myself after understanding what was happening.
+
+## Day-4
+
+
+
