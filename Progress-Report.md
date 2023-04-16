@@ -15,6 +15,6 @@
 * Started the toy example on docker and reproduced the results by myself after understanding what was happening.
 
 ## Day-4
-
+As I cant send data to the toy-example site, I had to create my own site with new assets and everything. I went over to FlexMeasures website to understand how to install FlexMeasures in my own pc(either using docker or python)+ I was trying to understand the role of MQTT as I haven't used it before.
 
 
