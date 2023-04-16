@@ -20,6 +20,13 @@ This example is optimizing our battery storage device, by giving it future day d
 ![P-5](https://user-images.githubusercontent.com/73241051/232327514-e3c3cd58-a120-4ae2-9bdf-3dc81f3fa400.png)
 ![P-6](https://user-images.githubusercontent.com/73241051/232327515-a5581b13-ddba-49ef-87ca-cafd33c873ad.png)
 ![P-7](https://user-images.githubusercontent.com/73241051/232327519-63763bb5-a8ef-4568-82da-9424a77b8bf9.png)
+This example works by optimizing its assets (battery) depending on future projected data (e.g., pricing, temperature, etc.). It guarantees system optimization and lower running costs for the user of the system. The steps required to run it and the code used is attached with the above screenshots as well as on the site of toy site.(I have utilized this example with the help of docker instead of Linux)
+We start by setting up a Postgres database within a Docker container and then instructing FlexMeasures to create all the necessary tables within that database. As Docker is a platform that allows us to package and run software applications in isolated environments called containers, We use it to run a Postgres database so that we can ensure that the database is running consistently and predictably across different systems.
+Then we create a FlexMeasures Network which will be run by multiple containers (In this case FlexMeasures-tutorial-db and FlexMeasures-tutorial-fm) Then we hop on in a container and work our way around the toy example. We then create a new account of FlexMeasures software with the name 'toy-account' with solar and battery as its assets and then give ## sensor data of future so that asset(battery here) will get optimized.
+
+
+## Python app streaming data with MQTT and show these data in FlexMeasures UI
+
 
 
 
