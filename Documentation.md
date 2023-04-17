@@ -26,6 +26,8 @@ Then we create a FlexMeasures Network which will be run by multiple containers (
 
 
 ## Python app streaming data with MQTT and show these data in FlexMeasures UI
+Code is uploaded(ahmad.py is sending data and ahmad1.py is receiving and then uploading to a server(FlexMeasures here)
+
 
 
 
