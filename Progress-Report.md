@@ -17,4 +17,15 @@
 ## Day-4
 As I cant send data to the toy-example site, I had to create my own site with new assets and everything. I went over to FlexMeasures website to understand how to install FlexMeasures in my own pc(either using docker or python)+ I was trying to understand the role of MQTT as I haven't used it before.
 
+## Day-5
+Writing the code.
+The code was working but I was not able to publish the data on FlexMeasures Servers.
+I tried to install several times using pip, but it gave me error each and every time.
+![Screenshot (62)](https://user-images.githubusercontent.com/73241051/232700491-83851463-36f2-49cc-ac0c-a27e773e5529.png)
+![Screenshot (63)](https://user-images.githubusercontent.com/73241051/232700527-1b088756-0b3d-4763-8fff-b9789b792e5f.png)
+![Screenshot (64)](https://user-images.githubusercontent.com/73241051/232700564-f2db7795-24cf-492d-8377-e8c8fd31edaf.png)
+
+## Day-6,7
+Reading through the provided research paper and trying to work around it.
+
 
