@@ -27,5 +27,6 @@ I tried to install several times using pip, but it gave me error each and every 
 
 ## Day-6,7
 Reading through the provided research paper and trying to work around it.
+I am really sorry that the last 2 steps involving DOCKER IMAGE and .pdf are not completed after trying to work on them.
 
 
