@@ -31,6 +31,7 @@ Code is uploaded(ahmad.py is sending data and ahmad1.py is receiving and then up
 Here is the picture of MQTT explorer showing the uploaded data(which is changing regularly as we assigned random values to it)
 
 
+## Optimization of PV and Battery Energy Storage Size in Grid-Connected Microgrid
 
 
 
