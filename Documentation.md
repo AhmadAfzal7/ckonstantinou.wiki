@@ -29,9 +29,29 @@ Then we create a FlexMeasures Network which will be run by multiple containers (
 Code is uploaded(ahmad.py is sending data and ahmad1.py is receiving and then uploading to a server(FlexMeasures here))
 ![screenshot (44)](https://user-images.githubusercontent.com/73241051/232583661-aeaae843-442e-4496-8150-ad2309da3986.png)
 Here is the picture of MQTT explorer showing the uploaded data(which is changing regularly as we assigned random values to it)
+I think so having windows instead of Linux limited the amount of things I could have done in the project.
 
 
 ## Optimization of PV and Battery Energy Storage Size in Grid-Connected Microgrid
+PSO Based Algorithm - A metaheuristic (Metaheuristics are a type of algorithm that are used to find approximate solutions to optimization problems) optimization technique called PSO (Particle Swarm Optimization) is inspired by the social behaviour of fish schools and bird flocks. To locate the best answer to a given problem, a population of particles roams a multidimensional search space. Each particle is a potential solution, and its location in the search space reflects the value of the potential solution.
+Here, PSO is used to find the minimum points, meaning minimum cost(the objective function is energy cost which needs to be minimized). Particles in space represent PV and BESS module counts, which are initialized randomly. In every iteration, PSO generates random PV and BESS sizes, and their costs are compared with the global best. The lowest value is saved as the new global best. At the end of all iterations’ location, which means PV and BESS sizes, of the global best cost is the optimal point.
+
+We must first identify the objective function(here is the energy cost) that we wish to optimize before we can utilize PSO to solve an optimization problem. A scalar number that characterizes the quality of the solution should be returned by the objective function in response to a collection of input variables(cost of PV, BESS, grid prices etc).
+Once the objective function has been established, the PSO algorithm must be set up by defining its parameters, such as the quantity of particles(here it is 50), the maximum number of iterations(100 here), and the boundaries of the search space(Min and Max energy level of BESS). The minimum and maximum values that the input variables can have are specified by the search space bounds.
+Then, we initialize the particles(PV and BESS) by allocating their positions and speeds within the search space at random. The value of the objective function at each particle's location in the search space is then calculated in order to assess its fitness.
+Based on each particle's best position and the current global best position, we update each particle's velocity and position during each algorithm iteration. The PSO equations are used to perform this update. A stopping requirement, such as a maximum number of iterations or a specified level of convergence, must be satisfied before the PSO algorithm can halt. The algorithm's final position, known as the global best position, represents the best answer to the optimization issue.
+
+### To optimize the PV and BESS while taking energy cost as objective function via FlexMeasures-
+- FlexMeasures can be used to analyze past energy use trends. This will enable us to determine the hours of the day as well as the days of the week when we consume the most energy and, theoretically, when we may move our energy use to cheaper grid rates(we can also give future grid price data).
+The system should be designed to store extra energy for use during low-cost periods and maximize self-consumption during high-cost periods.(here the grid use is very less as we are aiming for self supported microgrid). We can also give the location input correctly and precisely as the solar irradiance can vary at different locations.
+
+### LIMITATIONS-
+Complexity
+Data availability
+Scalability(for large systems)
+Variation in RES output
+Inability to predict correct future conditions.
+ 
 
 
 
