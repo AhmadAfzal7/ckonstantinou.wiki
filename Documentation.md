@@ -32,7 +32,7 @@ Here is the picture of MQTT explorer showing the uploaded data(which is changing
 ### I think so having windows instead of Linux limited the amount of things I could have done in the project.
 
 
-## Optimization of PV and Battery Energy Storage Size in Grid-Connected Microgrid
+## Optimization of PV and Battery Energy Storage Size in Grid-Connected Microgrid(A generalised PSO algorithm code using MATLAB is attached-code.m)
 PSO Based Algorithm - A metaheuristic (Metaheuristics are a type of algorithm that are used to find approximate solutions to optimization problems) optimization technique called PSO (Particle Swarm Optimization) is inspired by the social behaviour of fish schools and bird flocks. To locate the best answer to a given problem, a population of particles roams a multidimensional search space. Each particle is a potential solution, and its location in the search space reflects the value of the potential solution.
 Here, PSO is used to find the minimum points, meaning minimum cost(the objective function is energy cost which needs to be minimized). Particles in space represent PV and BESS module counts, which are initialized randomly. In every iteration, PSO generates random PV and BESS sizes, and their costs are compared with the global best. The lowest value is saved as the new global best. At the end of all iterations’ location, which means PV and BESS sizes, of the global best cost is the optimal point.
 
