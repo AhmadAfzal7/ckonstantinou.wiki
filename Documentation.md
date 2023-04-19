@@ -29,7 +29,7 @@ Then we create a FlexMeasures Network which will be run by multiple containers (
 Code is uploaded(ahmad.py is sending data and ahmad1.py is receiving and then uploading to a server(FlexMeasures here))
 ![screenshot (44)](https://user-images.githubusercontent.com/73241051/232583661-aeaae843-442e-4496-8150-ad2309da3986.png)
 Here is the picture of MQTT explorer showing the uploaded data(which is changing regularly as we assigned random values to it)
-I think so having windows instead of Linux limited the amount of things I could have done in the project.
+### I think so having windows instead of Linux limited the amount of things I could have done in the project.
 
 
 ## Optimization of PV and Battery Energy Storage Size in Grid-Connected Microgrid
