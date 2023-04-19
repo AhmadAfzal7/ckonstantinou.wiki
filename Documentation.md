@@ -46,10 +46,10 @@ Based on each particle's best position and the current global best position, we 
 The system should be designed to store extra energy for use during low-cost periods and maximize self-consumption during high-cost periods.(here the grid use is very less as we are aiming for self supported microgrid). We can also give the location input correctly and precisely as the solar irradiance can vary at different locations.
 
 ### LIMITATIONS-
-Complexity
-Data availability
-Scalability(for large systems)
-Variation in RES output
+Complexity,
+Data availability,
+Scalability(for large systems),
+Variation in RES output, and
 Inability to predict correct future conditions.
  
 
